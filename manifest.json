@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "display_name": "SocketIO 中转服务",
+=======
+  "display_name": "<插件名称>",
+>>>>>>> d433ab497091e253aa33035e0b3fc6c295a1fa05
   "loading_order": 120,
   "requires": [],
   "optional": [],
