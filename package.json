@@ -23,7 +23,7 @@
     "@types/mark.js": "^8.11.12",
     "@types/toastr": "^2.1.44",
     "@typescript-eslint/parser": "^8.76.0",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "autoprefixer": "^10.7.1",
     "css-loader": "^7.1.5",
     "eslint": "^9.39.5",
@@ -63,7 +63,7 @@
     "socket.io-client": "^4.8.4",
     "tailwindcss": "^4.3.5",
     "type-fest": "^4.41.0",
-    "vue": "^3.5.47",
+    "vue": "^3.5.48",
     "zod": "^4.6.7"
   }
 }
